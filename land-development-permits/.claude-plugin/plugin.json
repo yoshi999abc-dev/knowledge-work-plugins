@@ -1,0 +1,8 @@
+{
+  "name": "land-development-permits",
+  "version": "0.1.0",
+  "description": "Support toolkit for land development permit consultants in Japan: cross-law permit screening (盛土規制法・林地開発・農地転用・保安林・残土条例・都市計画法), application document checklists, agency pre-consultation prep, resident briefing materials, volume check calculations, and structured case logging.",
+  "author": {
+    "name": "yoshi999abc-dev"
+  }
+}
