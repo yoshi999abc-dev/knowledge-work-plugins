@@ -1,0 +1,3 @@
+# Personal/local configuration — never commit (contains client data, rates, DB IDs)
+*.local.md
+.claude/*.local.md
